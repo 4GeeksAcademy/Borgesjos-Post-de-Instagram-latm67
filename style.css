@@ -1,0 +1,53 @@
+.post {
+    width: 500px;
+    height: 100px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+    margin-left: 450px;
+}
+
+.post-header {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.titulo h2 {
+    margin: 0;
+}
+
+.icon-left {
+  display:flex;
+  width: 50%;
+}
+
+.icon-left i {
+ align-content: center;
+}
+
+.icon-right {
+  width: 50%;
+  background-color: yellow;
+}
+
+.post-img {
+  width: 100%;
+  height: 300px;
+  overflow: hidden;
+  justify-content: center;
+}
+
+.post-img img {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  justify-content: center;
+}
+
+.post-icons {
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+}
