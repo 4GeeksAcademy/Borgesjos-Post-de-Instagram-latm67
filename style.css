@@ -1,10 +1,13 @@
+body {
+  background-color: black;
+}
 .post {
     width: 500px;
-    height: 100px;
     justify-content: center;
     align-items: center;
     margin-top: 50px;
     margin-left: 450px;
+    background-color: white;
 }
 
 .post-header {
@@ -50,4 +53,11 @@
     display:flex;
     justify-content: space-between;
     align-items: center;
+}
+.post-icons i {
+    font-size: 18px;
+    margin: 5px;
+}
+.post-body {
+  padding: 10px;
 }
